@@ -75,6 +75,8 @@ python tests/test_smoke.py
 | `rasad/telegram.py` | هشدار تلگرام |
 | `index.html` | داشبورد |
 | `data/` | خروجی‌ها (JSON) |
+| `tests/test_smoke.py` | تست سریع بدون اینترنت |
+| `.github/workflows/update.yml` | اجرای خودکار زمان‌بندی‌شده روی گیت‌هاب |
 
 برای اضافه‌کردن دارایی یا منبع خبر، فقط `rasad/config.py` را ویرایش کنید.
 
